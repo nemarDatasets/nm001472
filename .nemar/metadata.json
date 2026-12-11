@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Meng-Yun Wang": {
+      "orcid": "0000-0001-8408-4149"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/y84vu",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1186/s42492-020-00065-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001472",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001472",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "277 MB (20 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 18 participants who viewed periodic facial expression stimuli presented at 0.2 Hz. The conditions were neutral, happy, neutral-to-happy and happy-to-neutral expressions. Data were acquired with a CW6 system and converted to BIDS-NIRS (SNIRF) format. The dataset supports study of low-frequency hemodynamic oscillations in prefrontal cortex during steady-state visual stimulation.",
+  "methods_description": "Prefrontal fNIRS was recorded with a CW6 continuous-wave system while participants viewed facial expressions presented periodically at 0.2 Hz (neutral, happy, neutral-to-happy, happy-to-neutral). Nineteen Homer .nirs recordings from 18 participants were converted to SNIRF 1.1 and organized as BIDS-NIRS.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "steady-state visual evoked potential"
+    },
+    {
+      "term": "facial expression"
+    },
+    {
+      "term": "hemodynamic oscillations"
+    }
+  ],
+  "source_hash": "33b6a7e0a619df982a4521fc54faeeb67256d94169cf24a9a6dfcc65b8f78751"
+}
