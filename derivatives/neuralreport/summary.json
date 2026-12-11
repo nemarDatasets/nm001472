@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli",
+  "modality": "nirs",
+  "n_subjects": 18,
+  "n_recordings": 19,
+  "recording_hours": 3.846111
+}

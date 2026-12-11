@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}
