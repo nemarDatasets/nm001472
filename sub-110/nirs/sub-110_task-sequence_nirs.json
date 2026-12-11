@@ -1,0 +1,9 @@
+{
+  "TaskName": "sequence",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 12,
+  "RecordingDuration": 646.0,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,9 @@
+{
+  "TaskName": "emotionanticipate",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 64,
+  "NIRSSourceOptodeCount": 4,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1945.0,
+  "RecordingType": "continuous"
+}
