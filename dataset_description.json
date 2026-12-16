@@ -27,7 +27,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite \"SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli\" (https://osf.io/y84vu/) and the associated study (https://doi.org/10.1186/s42492-020-00065-7).",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The present experimental tests were approved by the Biomedical Ethics Board of the University of Macau."
   ]
