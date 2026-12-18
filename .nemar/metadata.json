@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SSVEP_fNIRS: Low-frequency hemodynamic oscillations in prefrontal cortex during periodic facial expression stimuli",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 18 participants viewing facial expressions presented periodically at 0.2 Hz (neutral, happy, neutral-to-happy, happy-to-neutral). The data were collected to test whether fNIRS can detect low-frequency hemodynamic oscillations in the prefrontal cortex during stimulation designed to induce steady-state visual evoked potentials. Twenty-one students were originally recruited, and data from 18 are distributed in the source OSF deposit. This release is a BIDS-NIRS (SNIRF) conversion of the original OSF deposit and contains 19 recordings totaling about 3.8 hours.",
-  "methods_description": "Prefrontal fNIRS was recorded with a CW6 system while participants viewed facial expressions presented periodically at 0.2 Hz. Original Homer .nirs recordings were converted to SNIRF and organized according to BIDS-NIRS.",
+  "description": "This dataset provides prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired while participants viewed facial expressions presented periodically at 0.2 Hz (neutral, happy, neutral-to-happy, happy-to-neutral). It contains 19 SNIRF recordings from 18 participants, totalling about 3.8 hours, converted to BIDS-NIRS from the original Homer .nirs files. The data support investigation of low-frequency hemodynamic oscillations in prefrontal cortex during steady-state visual evoked potential-inducing stimulation.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with a CW6 fNIRS system while participants viewed periodic facial expression stimuli at 0.2 Hz. Original Homer .nirs recordings were converted to SNIRF 1.1 in BIDS 1.10.0 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,17 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "steady-state visual evoked potential"
+      "term": "Facial Expression",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005149"
     },
     {
-      "term": "facial expression"
+      "term": "Hemodynamics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006439"
+    },
+    {
+      "term": "steady-state visual evoked potential"
     },
     {
       "term": "hemodynamic oscillations"
@@ -73,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "93d2473b9ab30cbaa70992cdd4d8693ceb5d21296dbd0b76bb56b191cc85eb53"
+  "source_hash": "ed7069cbb3626aebde8605dceef3a567c64e07a02280ebde9e2deebc48c36f0e"
 }
